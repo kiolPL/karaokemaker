@@ -1,0 +1,6 @@
+demucs==4.0.1
+openai-whisper
+soundfile
+unidecode
+customtkinter
+yt-dlp
