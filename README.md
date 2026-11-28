@@ -80,3 +80,7 @@ The song argument can also be a YouTube URL.
 ## Third-party components
 
 This project downloads and uses third-party models and libraries, each under its own license. Note in particular that the MMS forced-alignment model weights are released under **CC BY-NC 4.0** (non-commercial use). Only download and process material you have the right to use.
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE). Third-party models and libraries keep their own licenses (see above).
